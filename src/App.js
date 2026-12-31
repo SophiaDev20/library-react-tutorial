@@ -3,6 +3,7 @@ import Highlights from "./components/Highlights";
 import Landing from "./components/Landing";
 import Nav from "./components/Nav";
 import Featured from './components/Featured';
+import Discounted from './components/Discounted';
 
 
 function App() {
@@ -12,6 +13,8 @@ function App() {
 <Landing />
 <Highlights />
 <Featured />
+<Discounted />
+
     </div>
   );
 }

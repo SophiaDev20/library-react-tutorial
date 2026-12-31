@@ -35,21 +35,21 @@ const Nav = () => {
             <FontAwesomeIcon icon="times" />
           </button>
           <ul className="menu__links">
-            <li classNam="menu__list">
+            <li className="menu__list">
               <a href="/" className="menu__link">
                 Home
               </a>
             </li>
           </ul>
           <ul className="menu__links">
-            <li classNam="menu__list">
+            <li className="menu__list">
               <a href="/books" className="menu__link">
                 Books
               </a>
             </li>
           </ul>
           <ul className="menu__links">
-            <li classNam="menu__list">
+            <li className="menu__list">
               <a href="/cart" className="menu__link">
                 Cart
               </a>
